@@ -3,7 +3,7 @@
 //const SUPABASE_KEY = "PEGA_AQUI_TU_PUBLISHABLE_KEY";
 
 const SUPABASE_URL = "https://ppcuozicyirupdxumduj.supabase.co";
-const SUPABASE_KEY = "ppcuozicyirupdxumduj";
+const SUPABASE_KEY = "sb_publishable_dwiQrosGYzAUk2C8EntOJg_w2G3K9Ht";
 
 const db = window.supabase.createClient(
   SUPABASE_URL,
