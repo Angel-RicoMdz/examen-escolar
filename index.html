@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Examen escolar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <header>
+    <h1>EXAMEN ESCOLAR</h1>
+    <p>Plataforma de evaluación en línea</p>
+  </header>
+
+  <main>
+    <section id="login" class="panel">
+      <h2>Acceso de usuarios</h2>
+      <input id="email" type="email" placeholder="Correo / usuario">
+      <input id="password" type="password" placeholder="Matricula / contraseña">
+      <button id="register">Crear cuenta de alumno</button>
+      <button id="loginBtn">Iniciar sesión</button>
+      <p id="message"></p>
+    </section>
+
+    <section id="student" class="panel hidden">
+      <h2>Examen del alumno</h2>
+      <p id="studentStatus"></p>
+      <button id="startExam">Comenzar examen</button>
+      <div id="examArea" class="hidden">
+        <p id="warningCount">Advertencias: 0 / 2</p>
+        <div id="warning" class="hidden">
+          <h3>¡Advertencia!</h3>
+          <p>Has salido de la pantalla del examen.</p>
+          <button id="returnExam">Regresar al examen</button>
+        </div>
+        <iframe
+          id="form"
+          title="Microsoft Forms"
+          src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=EZDKymp73kSGHwlaLKiDtzvEqzixbHpGj0eYlxDfb21UMTFPOFZLNkYxWElTVkxUTVRCR0FNOFlZQSQlQCN0PWcu"
+          width="100%"
+          height="850">
+        </iframe>
+      </div>
+    </section>
+
+    <section id="admin" class="panel hidden">
+      <h2>Panel del profesor</h2>
+      <p>Administración de alumnos y exámenes.</p>
+      <button id="refresh">Actualizar alumnos</button>
+      <button id="unblockAll">Desbloquear a todos</button>
+      <div id="studentsList"></div>
+    </section>
+
+    <button id="logout" class="hidden">Cerrar sesión</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
