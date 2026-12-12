@@ -10,7 +10,7 @@ const db = window.supabase.createClient(
   SUPABASE_KEY
 );
 
-const FORM_URL = 'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=EZDKymp73kSGHwlaLKiDtzvEqzixbHpGj0eYlxDfb21UMTFPOFZLNkYxWElTVkxUTVRCR0FNOFlZQSQlQCN0PWcu';
+const FORM_URL = 'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=EZDKymp73kSGHwlaLKiDt97db4RZjbJAi96zt7ZRvehUMDUyRVMwM0RLTzY1NVJNMFFZNkJISUk5NSQlQCN0PWcu';
 const $ = id => document.getElementById(id);
 const show = id => $(id).classList.remove('hidden');
 const hide = id => $(id).classList.add('hidden');
